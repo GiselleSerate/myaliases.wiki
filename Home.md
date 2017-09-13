@@ -10,7 +10,7 @@ Goes to my install of Sublime Text 3.
 Returns you to your desktop. 
 
 ### srcbash
-Sources your .bashrc, contained in ~, and returns you to your previous working directory. 
+Sources your .bashrc. 
 
 # .bash_cpp
 Functions that use clang to perform C++ compilation and linking, specifically written for Harvey Mudd College's CS70 class. 
