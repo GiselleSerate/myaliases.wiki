@@ -12,7 +12,10 @@ if [ -f ~/.bash_aliases ]; then
   . ~/.bash_aliases
 fi
 ```
-Additionally, the install script will not be able to source your `.zshrc`, so you will have to do that manually after install. However, the [`src` alias](https://github.com/GiselleSerate/myaliases/wiki/.bash_nav) should still work after you've finished setup. 
+Additionally, the install script will not be able to source your `.zshrc`, so you will have to do that manually after install. However, the [`src` alias](https://github.com/GiselleSerate/myaliases/wiki/.bash_nav) should still work after you've finished setup.
+
+Tab completions will not work in zsh.
+
 ## Bash on OSX (or similar login shells)
 You will not have a `.bashrc` that runs on startup, and `.bash_aliases` may not be automatically included in your `.bash_profile`. You can run the `setup` script, but you should add the following to your `.bash_profile`:
 ```
