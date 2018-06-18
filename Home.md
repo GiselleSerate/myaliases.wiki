@@ -1,3 +1,6 @@
+# getting started
+For a quick start guide, see the [readme](https://github.com/GiselleSerate/myaliases/blob/master/README.md) in the repo root. 
+
 # usage
 Usage of functions and aliases, sectioned by file. 
 
