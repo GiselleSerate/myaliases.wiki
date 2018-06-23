@@ -10,6 +10,15 @@ A function to easily create persistent aliases which can replace `alias`.
 ## [.bash_cds](https://github.com/GiselleSerate/myaliases/wiki/.bash_cds)
 A function for directory bookmarking which can replace `cd`.
 
+## [.bash_git](https://github.com/GiselleSerate/myaliases/wiki/.bash_git)
+A function to commit and push all current changes in a Git repository. 
+
+## [.bash_grep](https://github.com/GiselleSerate/myaliases/wiki/.bash_grep)
+A function to conveniently search files recursively without handling grep options. 
+
+## [.bash_hg](https://github.com/GiselleSerate/myaliases/wiki/.bash_hg)
+A function to commit and push all current changes in a Mercurial repository.
+
 ## [.bash_nav](https://github.com/GiselleSerate/myaliases/wiki/.bash_nav)
 Functions that allow for better file system navigation.
 
